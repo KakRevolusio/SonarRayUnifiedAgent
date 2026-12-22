@@ -1,0 +1,51 @@
+{
+  "host": "127.0.0.1",
+  "httpPort": 9001,
+  "wsPort": 9002,
+  "fallbackPortOffsets": [0, 10, 20, 30, 100],
+  "enableTls": false,
+  "tlsCertPath": "",
+  "tlsKeyPath": "",
+  "logLevel": "info",
+  "logRetentionDays": 7,
+  "printer": {
+    "model": "SONARAY SL-3240RZ",
+    "matchPatterns": ["SONARAY", "SL-3240RZ", "SL-3240", "SL3240"],
+    "preferredQueue": "",
+    "networkHost": "",
+    "networkPort": 9100,
+    "preferredDevicePath": ""
+  },
+  "label": {
+    "unit": "mm",
+    "orientation": "portrait",
+    "widthMm": 65.0,
+    "heightMm": 45.0,
+    "dpi": 203,
+    "marginTopMm": 0.0,
+    "marginRightMm": 0.0,
+    "marginBottomMm": 0.0,
+    "marginLeftMm": 0.0,
+    "darkness": 18,
+    "speed": 4
+  },
+  "vendorProxy": {
+    "enabled": true,
+    "httpUrl": "http://127.0.0.1:19001",
+    "wsUrl": "ws://127.0.0.1:19002",
+    "legacyHttpUrl": "http://127.0.0.1:9001",
+    "exePath": "",
+    "autoStart": true,
+    "timeoutMs": 4000
+  },
+  "fallbackOrder": [
+    "vendor-proxy",
+    "direct-usb",
+    "raw-tcp",
+    "os-spooler",
+    "spool-queue"
+  ],
+  "allowQueueFallback": true,
+  "retryPerBackend": 1,
+  "circuitBreakerCooldownMs": 15000
+}

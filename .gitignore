@@ -1,0 +1,57 @@
+# Build outputs & packaged installers (upload these to GitHub Releases instead of committing)
+dist/
+build/
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.AppImage
+*.run
+*.zip
+*.tar.gz
+
+# Bundled proprietary runtimes & vendor files (never commit private keys or vendor binaries)
+runtime/
+vendor/
+vendor-print-server/
+Micro Servel Local Print/
+SONARAY_4*/
+*.dll
+*.lib
+*.sys
+*.cat
+*.img
+
+# Runtime state, logs, offline print queue, & local user config
+logs/
+queue/
+*.log
+runtime-state.json
+config.json
+!config/default.json
+
+# TLS certificates & private keys
+certs/
+crt/
+*.key
+*.crt
+*.pem
+*.pfx
+*.p12
+
+# Node / Python / OS / Editor artifacts
+node_modules/
+npm-debug.log*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+.env
+.env.*

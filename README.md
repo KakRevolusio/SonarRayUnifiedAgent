@@ -4,6 +4,21 @@ Satu agen cetak & RFID lintas platform (**Windows 10/11, macOS, Linux**) tanpa d
 
 ---
 
+## Download Installer (`v1.0.0`)
+
+Semua hasil build tersedia langsung di halaman **[GitHub Releases `v1.0.0`](https://github.com/KakRevolusio/SonarRayUnifiedAgent/releases/tag/v1.0.0)** *(tidak di-commit ke git history agar ukuran repo tetap ringan)*:
+
+| OS | File Installer | Ukuran | Link Download | SHA-256 |
+| --- | --- | --- | --- | --- |
+| **Windows 10 & 11** | `SonarRayAllInOne-Setup-1.0.0.exe` | 79 MB | [Download `.exe`](https://github.com/KakRevolusio/SonarRayUnifiedAgent/releases/download/v1.0.0/SonarRayAllInOne-Setup-1.0.0.exe) | `c86ae8e4115c5d533103288a1b0997e9e39b3c6ca2c8747391ff59346b0c5e6c` |
+| **macOS** *(M1–M4 & Intel)* | `SONARAY-Unified-Agent-1.0.0.dmg` | 1.2 MB | [Download `.dmg`](https://github.com/KakRevolusio/SonarRayUnifiedAgent/releases/download/v1.0.0/SONARAY-Unified-Agent-1.0.0.dmg) | `0e2bf782d4a70431c34941c37393e3ff3b38a06d36c6e03bb5aea0b5096e8e24` |
+| **Linux** *(Ubuntu/Debian)* | `SONARAY-Unified-Agent-1.0.0-all.deb` | 30 KB | [Download `.deb`](https://github.com/KakRevolusio/SonarRayUnifiedAgent/releases/download/v1.0.0/SONARAY-Unified-Agent-1.0.0-all.deb) | `b43fbfad5bdebd68cb06aa4b0d8488ed94e5d65791a328fc7bf96c227bd6bfaa` |
+| **Linux** *(Universal)* | `SONARAY-Unified-Agent-1.0.0-linux.run` | 43 KB | [Download `.run`](https://github.com/KakRevolusio/SonarRayUnifiedAgent/releases/download/v1.0.0/SONARAY-Unified-Agent-1.0.0-linux.run) | `95a3779f2a1984549eebb151ec19cd3dca44f1769356751270c17838bdf8cb4c` |
+
+> **Catatan:** File `.exe` membundel driver & binary vendor `SONARAY`/`Dascom` (ditujukan untuk distribusi internal tim pada repo private ini).
+
+---
+
 ## Arsitektur Sistem
 
 ```mermaid
